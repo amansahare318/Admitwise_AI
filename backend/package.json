@@ -1,0 +1,23 @@
+{
+  "name": "admitwise-ai-backend",
+  "version": "1.0.0",
+  "description": "Flask backend for CET Admission Predictor",
+  "main": "app.py",
+  "scripts": {
+    "start": "venv\\Scripts\\python app.py",
+    "dev": "venv\\Scripts\\python app.py",
+    "install-deps": "python -m venv venv && venv\\Scripts\\python -m pip install -r requirements.txt"
+  },
+  "keywords": [
+    "flask",
+    "python",
+    "cet",
+    "admission",
+    "prediction"
+  ],
+  "author": "AdmitWise AI",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

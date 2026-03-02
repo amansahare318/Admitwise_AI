@@ -1,0 +1,37 @@
+{
+  "name": "admitwise-ai",
+  "version": "1.0.0",
+  "description": "CET Admission Predictor - Full Stack Application",
+  "main": "index.js",
+  "scripts": {
+    "start": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "backend": "cd backend && venv\\Scripts\\activate.bat && python app.py",
+    "frontend": "cd frontend && npm start",
+    "install-all": "npm run install-backend && npm run install-frontend",
+    "install-backend": "cd backend && python -m venv venv && venv\\Scripts\\activate.bat && pip install -r requirements.txt",
+    "install-frontend": "cd frontend && npm install",
+    "build": "cd frontend && npm run build",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "setup": "npm run install-all"
+  },
+  "keywords": [
+    "cet",
+    "admission",
+    "prediction",
+    "flask",
+    "react",
+    "tailwind"
+  ],
+  "author": "AdmitWise AI",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "python": ">=3.8.0"
+  },
+  "dependencies": {
+    "@clerk/clerk-react": "^5.48.1"
+  }
+}
